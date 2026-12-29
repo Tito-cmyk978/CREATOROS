@@ -1,0 +1,6 @@
+{
+  "name": "CREATOROS",
+  "description": "A business operating system for independent content creators to manage deals, campaigns, agreements, invoices, and usage rights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
